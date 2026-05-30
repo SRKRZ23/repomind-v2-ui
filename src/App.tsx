@@ -79,7 +79,7 @@ export default function App() {
       )}
 
       <footer style={s.footer}>
-        Built on AMD MI300X · Tashkent → ATL1 · MIT
+        Built on AMD MI300X · MIT
       </footer>
     </div>
   )
